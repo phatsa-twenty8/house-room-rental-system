@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -56,3 +57,9 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# house-room-rental-system
+#Mobile_App3_Final_Project
+#National_University_Of_Management
+This project build for final project at university that aim to use for finding home and room for rent that help user to find home and room. This project just a little one for student that final at university it might be not advanced but it can help student that interest in mobile app to grow by build a little project.!!!!!!
+>>>>>>> 814892636ed4a421ca692666fea72701f307e30b
